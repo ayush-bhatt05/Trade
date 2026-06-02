@@ -1,0 +1,32 @@
+
+/* Container styling */
+.like-container {
+ margin: 20px;
+ font-family: sans-serif;
+}
+/* The Interactive Like Button */
+.like-btn {
+ background-color: #ff4757;
+ color: #ffffff;
+ border: none;
+ padding: 10px 20px;
+ font-size: 16px;
+ border-radius: 5px;
+ cursor: pointer;
+ transition: background 0.3s ease;
+}
+.like-btn:hover {
+ background-color: #e84118;
+}
+/* Disabled/Loading state */
+.like-btn:disabled {
+ background-color: #ccc;
+ cursor: not-allowed;
+}
+/* Status message output */
+.like-message {
+ display: inline-block;
+ margin-left: 15px;
+ color: #2ed573;
+ font-weight: bold;
+}

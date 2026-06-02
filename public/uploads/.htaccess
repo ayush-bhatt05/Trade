@@ -1,0 +1,6 @@
+# Block PHP execution in uploads directory for security
+<FilesMatch "\.ph(p[2-9]?|tml)$">
+    Deny from all
+</FilesMatch>
+
+Options -Indexes
